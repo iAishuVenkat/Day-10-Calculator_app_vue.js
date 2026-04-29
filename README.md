@@ -1,13 +1,14 @@
 # Vue.js Calculator App
+
 A simple calculator built with Vue.js. This README explains what Vue is, how it compares to React, and how this app actually works under the hood — written for anyone, not just developers.
 ------
 ## App Architecture
 
-![App Architecture](./architecture.png)
+![App Architecture](./Architecture.png)
 
 ## Vue.js vs React
 
-![Vue vs React](./vue-vs-react.png)
+![Vue vs React](./react vs vue js.png)
 
 ---
 
