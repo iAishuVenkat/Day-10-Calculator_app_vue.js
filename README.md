@@ -8,7 +8,7 @@ A simple calculator built with Vue.js. This README explains what Vue is, how it 
 
 ## Vue.js vs React
 
-![Vue vs React](./react vs vue js.png)
+![Vue vs React](./react_vs_vue_js.png)
 
 ---
 
