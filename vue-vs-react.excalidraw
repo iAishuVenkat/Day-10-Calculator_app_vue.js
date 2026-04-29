@@ -1,0 +1,431 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "main-title",
+      "type": "text",
+      "x": 180, "y": 24, "width": 640, "height": 40, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Vue.js vs React — Explained Simply",
+      "fontSize": 30, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 28
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "x": 180, "y": 68, "width": 640, "height": 22, "angle": 0,
+      "strokeColor": "#888", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Both build interactive web pages. They just think differently about how to do it.",
+      "fontSize": 14, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "analogy-box",
+      "type": "rectangle",
+      "x": 40, "y": 104, "width": 920, "height": 60, "angle": 0,
+      "strokeColor": "#9c36b5", "backgroundColor": "#f3d9fa",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "analogy-text",
+      "type": "text",
+      "x": 60, "y": 116, "width": 880, "height": 40, "angle": 0,
+      "strokeColor": "#5f3dc4", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "🏠  Think of building a webpage like building a house.\n      Vue gives you a pre-designed floor plan. React gives you raw bricks and total freedom.",
+      "fontSize": 14, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-col",
+      "type": "rectangle",
+      "x": 40, "y": 180, "width": 440, "height": 1180, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#ebfbee",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-col-title",
+      "type": "text",
+      "x": 140, "y": 194, "width": 240, "height": 32, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "💚  Vue.js",
+      "fontSize": 24, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 22
+    },
+    {
+      "id": "vue-tagline",
+      "type": "text",
+      "x": 60, "y": 230, "width": 400, "height": 20, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "\"The friendly beginner kit\"",
+      "fontSize": 13, "fontFamily": 2, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-col",
+      "type": "rectangle",
+      "x": 520, "y": 180, "width": 440, "height": 1180, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-col-title",
+      "type": "text",
+      "x": 620, "y": 194, "width": 240, "height": 32, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "⚛️  React",
+      "fontSize": 24, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 22
+    },
+    {
+      "id": "react-tagline",
+      "type": "text",
+      "x": 540, "y": 230, "width": 400, "height": 20, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "\"The powerful pro toolkit\"",
+      "fontSize": 13, "fontFamily": 2, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "sec1-banner",
+      "type": "rectangle",
+      "x": 40, "y": 262, "width": 920, "height": 28, "angle": 0,
+      "strokeColor": "#555", "backgroundColor": "#dee2e6",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100
+    },
+    {
+      "id": "sec1-banner-text",
+      "type": "text",
+      "x": 40, "y": 268, "width": 920, "height": 18, "angle": 0,
+      "strokeColor": "#333", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "📁  1. FILE STRUCTURE",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-org-box",
+      "type": "rectangle",
+      "x": 60, "y": 298, "width": 400, "height": 200, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#d3f9d8",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-org-text",
+      "type": "text",
+      "x": 75, "y": 308, "width": 370, "height": 180, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like a lunchbox with compartments 🍱\nOne .vue file, three tidy sections:\n\n  [ What it looks like ]  ← <template>\n  [ How it behaves ]      ← <script>\n  [ How it's styled ]     ← <style scoped>\n\n✅ Clean separation. Easy to find things.\n\n💻 Tech: Single File Component (SFC).\n   Each section compiles separately.\n   Vue CLI bundles them via webpack.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-org-box",
+      "type": "rectangle",
+      "x": 540, "y": 298, "width": 400, "height": 200, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#d0ebff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-org-text",
+      "type": "text",
+      "x": 555, "y": 308, "width": 370, "height": 180, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like an open desk — everything mixed 🗂️\nOne .jsx file, HTML lives inside JS:\n\nfunction Calculator() {\n  return <div className=\"calc\">...</div>\n}\n\n⚠️ Flexible but unfamiliar at first.\n\n💻 Tech: JSX syntax. Babel transpiles\n   JSX into plain JS at build time.\n   HTML tags become React.createElement().",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "sec2-banner",
+      "type": "rectangle",
+      "x": 40, "y": 514, "width": 920, "height": 28, "angle": 0,
+      "strokeColor": "#555", "backgroundColor": "#dee2e6",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100
+    },
+    {
+      "id": "sec2-banner-text",
+      "type": "text",
+      "x": 40, "y": 520, "width": 920, "height": 18, "angle": 0,
+      "strokeColor": "#333", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "🔄  2. WHEN DATA CHANGES, DOES THE SCREEN UPDATE?",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-bind-box",
+      "type": "rectangle",
+      "x": 60, "y": 550, "width": 400, "height": 200, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#d3f9d8",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-bind-text",
+      "type": "text",
+      "x": 75, "y": 560, "width": 370, "height": 180, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like a smart whiteboard 🖊️\nChange data → screen updates. Both ways.\n\nType in box → data updates.\nData changes → box updates.\n✅ Vue handles both automatically.\n\n💻 Tech: v-model directive = two-way\n   binding. Uses getter/setter under\n   the hood via Vue's reactivity system\n   (Proxy in Vue 3, Object.defineProperty\n   in Vue 2).",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-bind-box",
+      "type": "rectangle",
+      "x": 540, "y": 550, "width": 400, "height": 200, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#d0ebff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-bind-text",
+      "type": "text",
+      "x": 555, "y": 560, "width": 370, "height": 180, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like a manual scoreboard 📋\nData flows one direction only.\nYou wire the reverse yourself.\n\n⚠️ More control, but more code.\n\n💻 Tech: One-way data flow. State\n   managed with useState() hook.\n   onChange handler calls setState,\n   which triggers a re-render of the\n   virtual DOM, then React diffs and\n   patches only what changed.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "sec3-banner",
+      "type": "rectangle",
+      "x": 40, "y": 766, "width": 920, "height": 28, "angle": 0,
+      "strokeColor": "#555", "backgroundColor": "#dee2e6",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100
+    },
+    {
+      "id": "sec3-banner-text",
+      "type": "text",
+      "x": 40, "y": 772, "width": 920, "height": 18, "angle": 0,
+      "strokeColor": "#333", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "🎨  3. STYLING (COLOURS, FONTS, LAYOUT)",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-style-box",
+      "type": "rectangle",
+      "x": 60, "y": 802, "width": 400, "height": 180, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#d3f9d8",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-style-text",
+      "type": "text",
+      "x": 75, "y": 812, "width": 370, "height": 160, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like painting one room at a time 🎨\nStyles only affect their own component.\nChange a button here — nothing else\nbreaks elsewhere. ✅ Safe by default.\n\n💻 Tech: <style scoped> adds a unique\n   data attribute (e.g. data-v-3f8a2c)\n   to every element at compile time.\n   CSS selectors are rewritten to match\n   only that attribute. Zero runtime cost.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-style-box",
+      "type": "rectangle",
+      "x": 540, "y": 802, "width": 400, "height": 180, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#d0ebff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-style-text",
+      "type": "text",
+      "x": 555, "y": 812, "width": 370, "height": 160, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like an open paint bucket 🪣\nNo built-in scoping. Styles can leak\nand affect other parts of the page.\n⚠️ You choose your own approach.\n\n💻 Tech options:\n   • CSS Modules → hashes class names\n   • styled-components → CSS-in-JS\n   • Tailwind → utility classes\n   • Plain global CSS (leaks by default)",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "sec4-banner",
+      "type": "rectangle",
+      "x": 40, "y": 998, "width": 920, "height": 28, "angle": 0,
+      "strokeColor": "#555", "backgroundColor": "#dee2e6",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100
+    },
+    {
+      "id": "sec4-banner-text",
+      "type": "text",
+      "x": 40, "y": 1004, "width": 920, "height": 18, "angle": 0,
+      "strokeColor": "#333", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "⚙️  4. HOW THE SCREEN UPDATES (RENDERING)",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-render-box",
+      "type": "rectangle",
+      "x": 60, "y": 1034, "width": 400, "height": 160, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#d3f9d8",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-render-text",
+      "type": "text",
+      "x": 75, "y": 1044, "width": 370, "height": 140, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Like a smart editor that only rewrites\nthe sentence that changed 📝\n\n💻 Tech: Vue uses a Virtual DOM.\n   When data changes, Vue compares\n   the new virtual DOM with the old one\n   (diffing), then updates only the real\n   DOM nodes that actually changed.\n   Vue 3 also compiles static parts\n   away entirely for extra speed.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-render-box",
+      "type": "rectangle",
+      "x": 540, "y": 1034, "width": 400, "height": 160, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#d0ebff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-render-text",
+      "type": "text",
+      "x": 555, "y": 1044, "width": 370, "height": 140, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Same smart editor, different workflow 📝\n\n💻 Tech: React also uses a Virtual DOM.\n   On state change, the whole component\n   function re-runs, producing a new\n   virtual DOM tree. React's reconciler\n   (Fiber) diffs old vs new and patches\n   only changed real DOM nodes.\n   useMemo / useCallback prevent\n   unnecessary re-renders.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "sec5-banner",
+      "type": "rectangle",
+      "x": 40, "y": 1210, "width": 920, "height": 28, "angle": 0,
+      "strokeColor": "#555", "backgroundColor": "#dee2e6",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100
+    },
+    {
+      "id": "sec5-banner-text",
+      "type": "text",
+      "x": 40, "y": 1216, "width": 920, "height": 18, "angle": 0,
+      "strokeColor": "#333", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "📈  5. WHO USES IT AND WHY",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "vue-who-box",
+      "type": "rectangle",
+      "x": 60, "y": 1246, "width": 400, "height": 100, "angle": 0,
+      "strokeColor": "#2f9e44", "backgroundColor": "#d3f9d8",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "vue-who-text",
+      "type": "text",
+      "x": 75, "y": 1256, "width": 370, "height": 80, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Beginners, solo devs, small-medium teams.\nAlibaba, Nintendo, GitLab use it.\n\n💻 ~4.6M weekly npm downloads.\n   Ecosystem: Pinia (state), Vue Router,\n   Nuxt.js (full-stack framework).",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "react-who-box",
+      "type": "rectangle",
+      "x": 540, "y": 1246, "width": 400, "height": 100, "angle": 0,
+      "strokeColor": "#1971c2", "backgroundColor": "#d0ebff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "react-who-text",
+      "type": "text",
+      "x": 555, "y": 1256, "width": 370, "height": 80, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Large teams, complex apps, big companies.\nMeta, Airbnb, Netflix use it.\n\n💻 ~24M weekly npm downloads.\n   Ecosystem: Redux/Zustand (state),\n   React Router, Next.js (full-stack).",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "left",
+      "verticalAlign": "top", "baseline": 12
+    },
+    {
+      "id": "bottom-box",
+      "type": "rectangle",
+      "x": 40, "y": 1364, "width": 920, "height": 100, "angle": 0,
+      "strokeColor": "#e67700", "backgroundColor": "#fff9db",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100, "roundness": { "type": 3 }
+    },
+    {
+      "id": "bottom-title",
+      "type": "text",
+      "x": 60, "y": 1376, "width": 880, "height": 22, "angle": 0,
+      "strokeColor": "#e67700", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "🧠  So which one should YOU use?",
+      "fontSize": 16, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 14
+    },
+    {
+      "id": "bottom-text",
+      "type": "text",
+      "x": 60, "y": 1404, "width": 880, "height": 50, "angle": 0,
+      "strokeColor": "#1e1e2e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 0, "opacity": 100,
+      "text": "Just starting out or building something small? → Go with Vue. Gentle learning curve, everything in one place.\nBuilding something big or joining a large team? → React is likely what they use. Worth learning next.",
+      "fontSize": 13, "fontFamily": 1, "textAlign": "center",
+      "verticalAlign": "top", "baseline": 12
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": null,
+    "zoom": { "value": 1 },
+    "scrollX": 0,
+    "scrollY": 0
+  },
+  "files": {}
+}
